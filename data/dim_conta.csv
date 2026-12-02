@@ -1,0 +1,10 @@
+﻿cod_conta;conta;grupo;ordem_grupo;ordem_conta
+C01;Receita bruta;Receita bruta;1;1
+C02;Deduções e impostos sobre vendas;Deduções;2;2
+C03;Custo dos serviços prestados;Custos;3;3
+C04;Salários e encargos;Despesas operacionais;4;4
+C05;Marketing e publicidade;Despesas operacionais;4;5
+C06;Viagens e representação;Despesas operacionais;4;6
+C07;Software e nuvem;Despesas operacionais;4;7
+C08;Aluguel e ocupação;Despesas operacionais;4;8
+C09;Serviços de terceiros;Despesas operacionais;4;9

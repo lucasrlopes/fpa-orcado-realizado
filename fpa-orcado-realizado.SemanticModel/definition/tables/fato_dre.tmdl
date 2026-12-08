@@ -1,6 +1,30 @@
 table fato_dre
 	lineageTag: 694781e7-2057-4aa2-856e-89a723046e06
 
+	/// Valor do cenário Orçado, com o sinal da DRE (receita +, custo e despesa -).
+	measure Orçado = CALCULATE(SUM(fato_dre[valor]), fato_dre[cenario] = "Orçado")
+		formatString: #,0.00
+		displayFolder: Orçado x Realizado
+		lineageTag: be33e92a-016f-4ac6-83ea-28eea1bd57bf
+
+	/// Valor do cenário Realizado, com o sinal da DRE (receita +, custo e despesa -).
+	measure Realizado = CALCULATE(SUM(fato_dre[valor]), fato_dre[cenario] = "Realizado")
+		formatString: #,0.00
+		displayFolder: Orçado x Realizado
+		lineageTag: 1bbd954e-1b50-41a3-aad1-42914fb2583f
+
+	/// Realizado menos Orçado. Como os valores têm o sinal da DRE, positivo é sempre favorável (mais receita ou menos despesa).
+	measure Variação = [Realizado] - [Orçado]
+		formatString: #,0.00
+		displayFolder: Orçado x Realizado
+		lineageTag: de760ea9-6267-4db9-9753-80932c573b72
+
+	/// Variação sobre o Orçado em módulo, para que o sinal continue indicando favorável (+) ou desfavorável (-).
+	measure 'Var %' = DIVIDE([Variação], ABS([Orçado]))
+		formatString: 0.0%
+		displayFolder: Orçado x Realizado
+		lineageTag: 04580dee-f41b-4c65-a4e8-a87e11daf789
+
 	column data
 		dataType: dateTime
 		isHidden

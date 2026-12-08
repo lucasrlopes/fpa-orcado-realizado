@@ -14,6 +14,7 @@ table dim_conta
 		lineageTag: 6d2415fa-d869-48b6-a3dc-f345cae798de
 		summarizeBy: none
 		sourceColumn: conta
+		sortByColumn: ordem_conta
 
 		annotation SummarizationSetBy = Automatic
 
@@ -22,11 +23,13 @@ table dim_conta
 		lineageTag: 681d4ff4-d058-43ef-bb37-ede51c2ace78
 		summarizeBy: none
 		sourceColumn: grupo
+		sortByColumn: ordem_grupo
 
 		annotation SummarizationSetBy = Automatic
 
 	column ordem_grupo
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: bec71bb3-9edd-437a-9a8f-b2f65d5284ed
 		summarizeBy: none
@@ -36,6 +39,7 @@ table dim_conta
 
 	column ordem_conta
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: ebab782e-cb32-433a-8a89-d44617a4d359
 		summarizeBy: none

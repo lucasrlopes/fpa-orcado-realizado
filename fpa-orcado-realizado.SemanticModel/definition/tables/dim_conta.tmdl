@@ -1,0 +1,57 @@
+table dim_conta
+	lineageTag: 55de97bc-0cc4-4f80-82bf-078a257d87c6
+
+	column cod_conta
+		dataType: string
+		lineageTag: 357604ac-7dbe-487c-bcf0-9c0d94e691da
+		summarizeBy: none
+		sourceColumn: cod_conta
+
+		annotation SummarizationSetBy = Automatic
+
+	column conta
+		dataType: string
+		lineageTag: 6d2415fa-d869-48b6-a3dc-f345cae798de
+		summarizeBy: none
+		sourceColumn: conta
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo
+		dataType: string
+		lineageTag: 681d4ff4-d058-43ef-bb37-ede51c2ace78
+		summarizeBy: none
+		sourceColumn: grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ordem_grupo
+		dataType: int64
+		formatString: 0
+		lineageTag: bec71bb3-9edd-437a-9a8f-b2f65d5284ed
+		summarizeBy: none
+		sourceColumn: ordem_grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ordem_conta
+		dataType: int64
+		formatString: 0
+		lineageTag: ebab782e-cb32-433a-8a89-d44617a4d359
+		summarizeBy: none
+		sourceColumn: ordem_conta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_conta = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\lucas\Documents\portfolio-dados\fpa-orcado-realizado\data\dim_conta.csv"), [Delimiter = ";", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Cabeçalhos promovidos" = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+				  #"Tipo de coluna alterado" = Table.TransformColumnTypes(#"Cabeçalhos promovidos", {{"cod_conta", type text}, {"conta", type text}, {"grupo", type text}, {"ordem_grupo", Int64.Type}, {"ordem_conta", Int64.Type}})
+				in
+				  #"Tipo de coluna alterado"
+
+	annotation PBI_ResultType = Table
+

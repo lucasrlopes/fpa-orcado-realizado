@@ -1,0 +1,62 @@
+table fato_dre
+	lineageTag: 694781e7-2057-4aa2-856e-89a723046e06
+
+	column data
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 6c1481b8-f159-48f5-832b-46d112f8b8ac
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cod_cc
+		dataType: string
+		isHidden
+		lineageTag: 8dc096f8-acb9-457b-9bf8-3f3936a1011c
+		summarizeBy: none
+		sourceColumn: cod_cc
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_conta
+		dataType: string
+		isHidden
+		lineageTag: 4aae7878-3ffd-4901-b54a-c2b9addb87f1
+		summarizeBy: none
+		sourceColumn: cod_conta
+
+		annotation SummarizationSetBy = Automatic
+
+	column cenario
+		dataType: string
+		lineageTag: 3b87ca5e-33a4-4889-aa25-03901866f9f0
+		summarizeBy: none
+		sourceColumn: cenario
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9c29af27-5077-4386-bd5c-2189c7c20129
+		summarizeBy: sum
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fato_dre = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\lucas\Documents\portfolio-dados\fpa-orcado-realizado\data\fato_dre.csv"), [Delimiter = ";", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Cabeçalhos promovidos" = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+				  #"Tipo de coluna alterado" = Table.TransformColumnTypes(#"Cabeçalhos promovidos", {{"data", type date}, {"cod_cc", type text}, {"cod_conta", type text}, {"cenario", type text}, {"valor", type number}}, "pt-BR")
+				in
+				  #"Tipo de coluna alterado"
+
+	annotation PBI_ResultType = Table
+

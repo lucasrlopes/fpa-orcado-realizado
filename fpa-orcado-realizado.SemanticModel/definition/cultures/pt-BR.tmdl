@@ -1,2 +1,1617 @@
 cultureInfo pt-BR
 
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "fato_dre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fato dre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fato_dre": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fato_dre.cod_cc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "cod_cc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cod cc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_cc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "cc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.cod_conta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "cod_conta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cod conta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_conta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.cenario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "cenario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cenario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "valor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "boldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gallantry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "lionheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pluck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "spirit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nerve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.orçado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Orçado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orçado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.realizado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Realizado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "realizado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.variação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Variação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variação": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.var_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Var %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "var %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "var percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "var pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim conta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_conta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta.cod_conta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta",
+			          "ConceptualProperty": "cod_conta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod conta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_conta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta.conta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta",
+			          "ConceptualProperty": "conta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "conta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta.grupo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta",
+			          "ConceptualProperty": "grupo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "grupo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Grupo da DRE": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta.ordem_grupo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta",
+			          "ConceptualProperty": "ordem_grupo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ordem grupo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ordem_grupo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_conta.ordem_conta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_conta",
+			          "ConceptualProperty": "ordem_conta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ordem conta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ordem_conta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_centro_custo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_centro_custo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim centro custo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_centro_custo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_centro_custo.cod_cc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_centro_custo",
+			          "ConceptualProperty": "cod_cc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod cc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_cc": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "cc": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "dim_centro_custo.centro_custo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_centro_custo",
+			          "ConceptualProperty": "centro_custo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "centro custo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "centro_custo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_centro_custo.diretoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_centro_custo",
+			          "ConceptualProperty": "diretoria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diretoria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim calendario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_calendario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_calendario.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.mes_num": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Mes_num"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "mes num": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me num": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Mes_num": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "me number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.ano_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "AnoMes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AnoMes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.ano_mes_num": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "AnoMes_num"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ano mes num": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ano me num": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "AnoMes_num": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ano me number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fato_dre_has_cenario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.cenario": {
+			          "Target": {
+			            "Entity": "fato_dre.cenario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.cenario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_cenarios"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.valor": {
+			          "Target": {
+			            "Entity": "fato_dre.valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_valor"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_orçado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.orçado": {
+			          "Target": {
+			            "Entity": "fato_dre.orçado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.orçado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_orçado"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_realizado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.realizado": {
+			          "Target": {
+			            "Entity": "fato_dre.realizado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.realizado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_realizado"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_variação": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.variação": {
+			          "Target": {
+			            "Entity": "fato_dre.variação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.variação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_variação"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_var_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.var_": {
+			          "Target": {
+			            "Entity": "fato_dre.var_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.var_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_var_"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_cod_conta": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.cod_conta": {
+			          "Target": {
+			            "Entity": "dim_conta.cod_conta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.cod_conta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_cod_contas"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_conta": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.conta": {
+			          "Target": {
+			            "Entity": "dim_conta.conta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.conta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_contas"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_grupo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.grupo": {
+			          "Target": {
+			            "Entity": "dim_conta.grupo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.grupo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_grupos"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_cod_cc": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.cod_cc": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.cod_cc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.cod_cc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_cod_cc"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_centro_custo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.centro_custo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.centro_custo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_centro_custos"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_diretoria": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.diretoria": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.diretoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.diretoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_diretorias"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.data": {
+			          "Target": {
+			            "Entity": "dim_calendario.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_data"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_anos"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.me": {
+			          "Target": {
+			            "Entity": "dim_calendario.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.trimestre": {
+			          "Target": {
+			            "Entity": "dim_calendario.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_trimestres"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano_me": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_ano_me"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_dim_conta": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "dim_conta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_dim_contas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "fato_dre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_fato_dres"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_dim_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          },
+			          "Nouns": [
+			            {
+			              "data": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_dim_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "fato_dre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_fato_dres"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_dim_centro_custo": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_dim_centro_custos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "fato_dre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_fato_dres"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

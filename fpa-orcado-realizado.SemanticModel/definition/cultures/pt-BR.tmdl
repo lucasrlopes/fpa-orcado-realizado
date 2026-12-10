@@ -342,6 +342,16 @@ cultureInfo pt-BR
 			          "realizado": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Resultado realizado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -393,6 +403,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Resultado vs. orçado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -897,10 +917,190 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
+			    },
+			    "fato_dre.receita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Receita"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Receita realizada": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.var__receita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Var % receita"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "var % receita": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "var percentage receita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "var pct receita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Receita vs. orçado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.realizado_ano_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "Realizado ano anterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "realizado ano anterior": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.YoY_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "YoY %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "YoY %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yoy percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yoy pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Resultado vs. 2024": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_dre.YoY__receita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_dre",
+			          "ConceptualProperty": "YoY % receita"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "YoY % receita": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yoy percentage receita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "yoy pct receita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Receita vs. 2024": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
-			    "fato_dre_has_cenario": {
+			    "fato_dre_has_dim_centro_custo": {
 			      "Binding": {
 			        "ConceptualEntity": "fato_dre"
 			      },
@@ -911,599 +1111,38 @@ cultureInfo pt-BR
 			            "Entity": "fato_dre"
 			          }
 			        },
-			        "fato_dre.cenario": {
-			          "Target": {
-			            "Entity": "fato_dre.cenario"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.cenario"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_cenarios"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_valor": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "fato_dre.valor": {
-			          "Target": {
-			            "Entity": "fato_dre.valor"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.valor"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_valor"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_orçado": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "fato_dre.orçado": {
-			          "Target": {
-			            "Entity": "fato_dre.orçado"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.orçado"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_orçado"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_realizado": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "fato_dre.realizado": {
-			          "Target": {
-			            "Entity": "fato_dre.realizado"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.realizado"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_realizado"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_variação": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "fato_dre.variação": {
-			          "Target": {
-			            "Entity": "fato_dre.variação"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.variação"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_variação"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_var_": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "fato_dre.var_": {
-			          "Target": {
-			            "Entity": "fato_dre.var_"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "fato_dre.var_"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_var_"
-			        }
-			      ]
-			    },
-			    "dim_conta_has_cod_conta": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_conta"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_conta": {
-			          "Target": {
-			            "Entity": "dim_conta"
-			          }
-			        },
-			        "dim_conta.cod_conta": {
-			          "Target": {
-			            "Entity": "dim_conta.cod_conta"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_conta"
-			            },
-			            "Object": {
-			              "Role": "dim_conta.cod_conta"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_contas_have_cod_contas"
-			        }
-			      ]
-			    },
-			    "dim_conta_has_conta": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_conta"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_conta": {
-			          "Target": {
-			            "Entity": "dim_conta"
-			          }
-			        },
-			        "dim_conta.conta": {
-			          "Target": {
-			            "Entity": "dim_conta.conta"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_conta"
-			            },
-			            "Object": {
-			              "Role": "dim_conta.conta"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_contas_have_contas"
-			        }
-			      ]
-			    },
-			    "dim_conta_has_grupo": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_conta"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_conta": {
-			          "Target": {
-			            "Entity": "dim_conta"
-			          }
-			        },
-			        "dim_conta.grupo": {
-			          "Target": {
-			            "Entity": "dim_conta.grupo"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_conta"
-			            },
-			            "Object": {
-			              "Role": "dim_conta.grupo"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_contas_have_grupos"
-			        }
-			      ]
-			    },
-			    "dim_centro_custo_has_cod_cc": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_centro_custo"
-			      },
-			      "State": "Generated",
-			      "Roles": {
 			        "dim_centro_custo": {
 			          "Target": {
 			            "Entity": "dim_centro_custo"
 			          }
-			        },
-			        "dim_centro_custo.cod_cc": {
-			          "Target": {
-			            "Entity": "dim_centro_custo.cod_cc"
-			          }
 			        }
 			      },
 			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_dim_centro_custos"
+			        },
 			        {
 			          "Attribute": {
 			            "Subject": {
 			              "Role": "dim_centro_custo"
 			            },
 			            "Object": {
-			              "Role": "dim_centro_custo.cod_cc"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_centro_custos_have_cod_cc"
-			        }
-			      ]
-			    },
-			    "dim_centro_custo_has_centro_custo": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_centro_custo"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_centro_custo": {
-			          "Target": {
-			            "Entity": "dim_centro_custo"
-			          }
-			        },
-			        "dim_centro_custo.centro_custo": {
-			          "Target": {
-			            "Entity": "dim_centro_custo.centro_custo"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_centro_custo"
-			            },
-			            "Object": {
-			              "Role": "dim_centro_custo.centro_custo"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_centro_custos_have_centro_custos"
-			        }
-			      ]
-			    },
-			    "dim_centro_custo_has_diretoria": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_centro_custo"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_centro_custo": {
-			          "Target": {
-			            "Entity": "dim_centro_custo"
-			          }
-			        },
-			        "dim_centro_custo.diretoria": {
-			          "Target": {
-			            "Entity": "dim_centro_custo.diretoria"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_centro_custo"
-			            },
-			            "Object": {
-			              "Role": "dim_centro_custo.diretoria"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_centro_custos_have_diretorias"
-			        }
-			      ]
-			    },
-			    "dim_calendario_has_data": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        },
-			        "dim_calendario.data": {
-			          "Target": {
-			            "Entity": "dim_calendario.data"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario.data"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_data"
-			        }
-			      ]
-			    },
-			    "dim_calendario_has_ano": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        },
-			        "dim_calendario.ano": {
-			          "Target": {
-			            "Entity": "dim_calendario.ano"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario.ano"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_anos"
-			        }
-			      ]
-			    },
-			    "dim_calendario_has_me": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        },
-			        "dim_calendario.me": {
-			          "Target": {
-			            "Entity": "dim_calendario.me"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario.me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_me"
-			        }
-			      ]
-			    },
-			    "dim_calendario_has_trimestre": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        },
-			        "dim_calendario.trimestre": {
-			          "Target": {
-			            "Entity": "dim_calendario.trimestre"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario.trimestre"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_trimestres"
-			        }
-			      ]
-			    },
-			    "dim_calendario_has_ano_me": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        },
-			        "dim_calendario.ano_me": {
-			          "Target": {
-			            "Entity": "dim_calendario.ano_me"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario.ano_me"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_ano_me"
-			        }
-			      ]
-			    },
-			    "fato_dre_has_dim_conta": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_dre"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_dre": {
-			          "Target": {
-			            "Entity": "fato_dre"
-			          }
-			        },
-			        "dim_conta": {
-			          "Target": {
-			            "Entity": "dim_conta"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_dre"
-			            },
-			            "Object": {
-			              "Role": "dim_conta"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_dres_have_dim_contas"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_conta"
-			            },
-			            "Object": {
 			              "Role": "fato_dre"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_contas_have_fato_dres"
+			          "ID": "dim_centro_custos_have_fato_dres"
 			        }
 			      ]
 			    },
@@ -1560,7 +1199,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "fato_dre_has_dim_centro_custo": {
+			    "fato_dre_has_dim_conta": {
 			      "Binding": {
 			        "ConceptualEntity": "fato_dre"
 			      },
@@ -1571,9 +1210,9 @@ cultureInfo pt-BR
 			            "Entity": "fato_dre"
 			          }
 			        },
-			        "dim_centro_custo": {
+			        "dim_conta": {
 			          "Target": {
-			            "Entity": "dim_centro_custo"
+			            "Entity": "dim_conta"
 			          }
 			        }
 			      },
@@ -1584,17 +1223,17 @@ cultureInfo pt-BR
 			              "Role": "fato_dre"
 			            },
 			            "Object": {
-			              "Role": "dim_centro_custo"
+			              "Role": "dim_conta"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "fato_dres_have_dim_centro_custos"
+			          "ID": "fato_dres_have_dim_contas"
 			        },
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "dim_centro_custo"
+			              "Role": "dim_conta"
 			            },
 			            "Object": {
 			              "Role": "fato_dre"
@@ -1602,7 +1241,733 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_centro_custos_have_fato_dres"
+			          "ID": "dim_contas_have_fato_dres"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_YoY__receita": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.YoY__receita": {
+			          "Target": {
+			            "Entity": "fato_dre.YoY__receita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.YoY__receita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_YoY__receita"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_YoY_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.YoY_": {
+			          "Target": {
+			            "Entity": "fato_dre.YoY_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.YoY_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_YoY_"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_realizado_ano_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.realizado_ano_anterior": {
+			          "Target": {
+			            "Entity": "fato_dre.realizado_ano_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.realizado_ano_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_realizado_ano_anterior"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_var__receita": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.var__receita": {
+			          "Target": {
+			            "Entity": "fato_dre.var__receita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.var__receita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_var__receita"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_receita": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.receita": {
+			          "Target": {
+			            "Entity": "fato_dre.receita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.receita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_receita"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano_me": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_ano_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.trimestre": {
+			          "Target": {
+			            "Entity": "dim_calendario.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_trimestres"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.me": {
+			          "Target": {
+			            "Entity": "dim_calendario.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_anos"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.data": {
+			          "Target": {
+			            "Entity": "dim_calendario.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_data"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_diretoria": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.diretoria": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.diretoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.diretoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_diretorias"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_centro_custo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.centro_custo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.centro_custo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_centro_custos"
+			        }
+			      ]
+			    },
+			    "dim_centro_custo_has_cod_cc": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_centro_custo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_centro_custo": {
+			          "Target": {
+			            "Entity": "dim_centro_custo"
+			          }
+			        },
+			        "dim_centro_custo.cod_cc": {
+			          "Target": {
+			            "Entity": "dim_centro_custo.cod_cc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_centro_custo"
+			            },
+			            "Object": {
+			              "Role": "dim_centro_custo.cod_cc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_centro_custos_have_cod_cc"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_grupo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.grupo": {
+			          "Target": {
+			            "Entity": "dim_conta.grupo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.grupo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_grupos"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_conta": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.conta": {
+			          "Target": {
+			            "Entity": "dim_conta.conta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.conta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_contas"
+			        }
+			      ]
+			    },
+			    "dim_conta_has_cod_conta": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_conta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_conta": {
+			          "Target": {
+			            "Entity": "dim_conta"
+			          }
+			        },
+			        "dim_conta.cod_conta": {
+			          "Target": {
+			            "Entity": "dim_conta.cod_conta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_conta"
+			            },
+			            "Object": {
+			              "Role": "dim_conta.cod_conta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_contas_have_cod_contas"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_var_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.var_": {
+			          "Target": {
+			            "Entity": "fato_dre.var_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.var_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_var_"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_variação": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.variação": {
+			          "Target": {
+			            "Entity": "fato_dre.variação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.variação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_variação"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_realizado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.realizado": {
+			          "Target": {
+			            "Entity": "fato_dre.realizado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.realizado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_realizado"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_orçado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.orçado": {
+			          "Target": {
+			            "Entity": "fato_dre.orçado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.orçado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_orçado"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.valor": {
+			          "Target": {
+			            "Entity": "fato_dre.valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_valor"
+			        }
+			      ]
+			    },
+			    "fato_dre_has_cenario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_dre"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_dre": {
+			          "Target": {
+			            "Entity": "fato_dre"
+			          }
+			        },
+			        "fato_dre.cenario": {
+			          "Target": {
+			            "Entity": "fato_dre.cenario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_dre"
+			            },
+			            "Object": {
+			              "Role": "fato_dre.cenario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_dres_have_cenarios"
 			        }
 			      ]
 			    }

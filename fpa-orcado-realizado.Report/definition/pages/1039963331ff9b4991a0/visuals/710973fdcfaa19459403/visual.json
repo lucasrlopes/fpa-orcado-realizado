@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "710973fdcfaa19459403",
+  "position": {
+    "x": 14.47728760308941,
+    "y": 215.34965309595498,
+    "z": 1,
+    "height": 291.35541301217438,
+    "width": 1905.5729807566436,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "Receita"
+                }
+              },
+              "queryRef": "fato_dre.Receita",
+              "nativeQueryRef": "Receita realizada",
+              "displayName": "Receita realizada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "Var % receita"
+                }
+              },
+              "queryRef": "fato_dre.Var % receita",
+              "nativeQueryRef": "Receita vs. orçado",
+              "displayName": "Receita vs. orçado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "YoY % receita"
+                }
+              },
+              "queryRef": "fato_dre.YoY % receita",
+              "nativeQueryRef": "Receita vs. 2024",
+              "displayName": "Receita vs. 2024"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "Realizado"
+                }
+              },
+              "queryRef": "fato_dre.Realizado",
+              "nativeQueryRef": "Resultado realizado",
+              "displayName": "Resultado realizado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "Var %"
+                }
+              },
+              "queryRef": "fato_dre.Var %",
+              "nativeQueryRef": "Resultado vs. orçado",
+              "displayName": "Resultado vs. orçado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "YoY %"
+                }
+              },
+              "queryRef": "fato_dre.YoY %",
+              "nativeQueryRef": "Resultado vs. 2024",
+              "displayName": "Resultado vs. 2024"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -7,17 +7,16 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation __PBI_TimeIntelligenceEnabled = 1
+annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["dim_cliente","dim_produto","fato_vendas"]
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
 
 ref table dim_cliente
 ref table dim_produto
 ref table fato_vendas
-ref table DateTableTemplate_930bf4d9-8924-4b35-95f7-d655ecb548fe
-ref table LocalDateTable_1321be03-827d-4a9f-94c3-e4555a1916f0
+ref table dim_calendario
 
 ref cultureInfo pt-BR
 

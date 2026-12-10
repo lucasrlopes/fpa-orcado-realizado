@@ -1,8 +1,3 @@
-relationship ff0f7102-cf82-4a18-a1c5-13c08e8d5095
-	joinOnDateBehavior: datePartOnly
-	fromColumn: fato_vendas.data_compra
-	toColumn: LocalDateTable_1321be03-827d-4a9f-94c3-e4555a1916f0.Date
-
 relationship AutoDetected_69e8bafc-b836-4752-a2b9-9bb0063bf0ee
 	fromColumn: fato_vendas.cod_cliente
 	toColumn: dim_cliente.cod_cliente
@@ -10,4 +5,8 @@ relationship AutoDetected_69e8bafc-b836-4752-a2b9-9bb0063bf0ee
 relationship AutoDetected_5e34bdd0-1b32-403a-b8fe-e3ab491cc2c2
 	fromColumn: fato_vendas.cod_produto
 	toColumn: dim_produto.cod_produto
+
+relationship fato_vendas_data_compra_dim_calendario_Data
+	fromColumn: fato_vendas.data_compra
+	toColumn: dim_calendario.Data
 

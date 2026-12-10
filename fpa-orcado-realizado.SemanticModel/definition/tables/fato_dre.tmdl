@@ -55,6 +55,50 @@ table fato_dre
 		displayFolder: Ano anterior
 		lineageTag: f0c95d47-63b4-421e-9a71-593758080fc4
 
+	/// Frase de abertura da página Executiva: resultado do ano, distância do orçado e do ano anterior. Muda sozinha com o ano escolhido.
+	measure 'Título executivo' =
+			VAR ano = SELECTEDVALUE(dim_calendario[Ano])
+			VAR res = [Realizado]
+			VAR varOrc = [Var %]
+			VAR yoy = [YoY %]
+			VAR txtOrc = FORMAT(ABS(varOrc), "0.0%") & IF(varOrc < 0, " abaixo", " acima") & " do orçado"
+			VAR txtYoY = IF(ISBLANK(yoy), "", " e " & FORMAT(ABS(yoy), "0.0%") & IF(yoy < 0, " abaixo de ", " acima de ") & (ano - 1))
+			RETURN
+			    IF(
+			        ISBLANK(ano),
+			        "Selecione um ano",
+			        ano & ": resultado de R$ " & FORMAT(res / 1000000, "0.00") & " mi, " & txtOrc & txtYoY
+			    )
+		displayFolder: Narrativa
+		lineageTag: bec51071-259b-46f7-8437-c136c11d9f16
+
+	/// Explica onde está o desvio: centro de custo com pior variação e as 2 contas com pior Var %.
+	measure 'Texto desvios' =
+			VAR piorCC = TOPN(1, VALUES(dim_centro_custo[centro_custo]), [Variação], ASC)
+			VAR nomeCC = MAXX(piorCC, dim_centro_custo[centro_custo])
+			VAR varCC = CALCULATE([Variação], piorCC)
+			VAR contas = TOPN(2, FILTER(VALUES(dim_conta[conta]), [Var %] < 0), [Var %], ASC)
+			VAR txtContas = CONCATENATEX(contas, dim_conta[conta] & " (" & FORMAT([Var %], "0.0%") & ")", " e ", [Var %], ASC)
+			RETURN
+			    "Maior desvio: " & nomeCC & ", R$ " & FORMAT(ABS(varCC) / 1000000, "0.00") & " mi "
+			        & IF(varCC < 0, "abaixo", "acima") & " do orçado. Contas mais abaixo do orçado: " & txtContas & "."
+		displayFolder: Narrativa
+		lineageTag: 3e3ba007-3001-4b47-a9b8-00ea4d3330bc
+
+	/// Título do gráfico de colunas: quantos meses ficaram abaixo do orçado e qual foi o pior.
+	measure 'Título gráfico mensal' =
+			VAR meses = FILTER(VALUES(dim_calendario[Mes]), NOT ISBLANK([Variação]))
+			VAR abaixo = COUNTROWS(FILTER(meses, [Variação] < 0))
+			VAR total = COUNTROWS(meses)
+			VAR pior = TOPN(1, meses, [Variação], ASC)
+			VAR nomePior = MAXX(pior, dim_calendario[Mes])
+			VAR varPior = CALCULATE([Variação], pior)
+			RETURN
+			    abaixo & " de " & total & " meses abaixo do orçado. Pior mês: " & nomePior
+			        & " (R$ " & FORMAT(ABS(varPior) / 1000, "#,0") & " mil abaixo)"
+		displayFolder: Narrativa
+		lineageTag: 30bfd011-a782-458a-98db-9e77ab0d2b3e
+
 	column data
 		dataType: dateTime
 		isHidden

@@ -3,7 +3,7 @@
   "name": "2bf73ede74188c9d0117",
   "position": {
     "x": 14.47728760308941,
-    "y": 515.75337086006027,
+    "y": 573.66252127241785,
     "z": 2,
     "height": 483.17947375310905,
     "width": 1905.5729807566436,
@@ -185,8 +185,13 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Variação do resultado vs. orçado por mês (positivo = favorável)'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_dre"
+                    }
+                  },
+                  "Property": "Título gráfico mensal"
                 }
               }
             }
@@ -199,7 +204,14 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Variação do resultado vs. orçado por mês (positivo = favorável)'"
                 }
               }
             }

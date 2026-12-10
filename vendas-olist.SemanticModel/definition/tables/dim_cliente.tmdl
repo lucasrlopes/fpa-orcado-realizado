@@ -1,0 +1,47 @@
+table dim_cliente
+	lineageTag: 26840e55-8cf5-4bc1-b5c8-9c345dc29ec6
+
+	column cod_cliente
+		dataType: string
+		lineageTag: 595c8a4a-c3f6-4563-ba22-240c33f1f252
+		summarizeBy: none
+		sourceColumn: cod_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column cliente
+		dataType: string
+		lineageTag: a50470ce-c081-42c1-82e2-b49be7dc90b2
+		summarizeBy: none
+		sourceColumn: cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column cidade
+		dataType: string
+		lineageTag: fba10ce8-78f3-41b2-8913-fc77108e917b
+		summarizeBy: none
+		sourceColumn: cidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: 538ddf42-6b9a-4cfd-a33a-0b41e5cf3d2c
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_cliente = m
+		mode: import
+		source =
+				let
+				    Fonte = Python.Execute("import sqlite3#(lf)import pandas as pd#(lf)#(lf)banco = r""C:\Users\lucas\Documents\portfolio-dados\sql-olist\data\olist.db""#(lf)con = sqlite3.connect(banco)#(lf)#(lf)fato_vendas = pd.read_sql(""SELECT * FROM vw_fato_vendas"", con)#(lf)dim_produto = pd.read_sql(""SELECT * FROM vw_dim_produto"", con)#(lf)dim_cliente = pd.read_sql(""SELECT * FROM vw_dim_cliente"", con)#(lf)#(lf)fato_vendas[""data_compra""] = pd.to_datetime(fato_vendas[""data_compra""])#(lf)#(lf)con.close()"),
+				    dim_cliente1 = Fonte{[Name="dim_cliente"]}[Value],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(dim_cliente1,{{"cod_cliente", type text}, {"cliente", type text}, {"cidade", type text}, {"estado", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+

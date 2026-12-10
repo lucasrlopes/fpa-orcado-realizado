@@ -1,0 +1,31 @@
+table dim_produto
+	lineageTag: bf1381ea-7467-4bfc-bf77-0ce1fb2cd74f
+
+	column cod_produto
+		dataType: string
+		lineageTag: 729b6ed3-c3ea-4ffe-a4e3-22e71cb7dafb
+		summarizeBy: none
+		sourceColumn: cod_produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria
+		dataType: string
+		lineageTag: 60dcf815-48c1-48ad-bc5d-86febcfbeaa3
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_produto = m
+		mode: import
+		source =
+				let
+				    Fonte = Python.Execute("import sqlite3#(lf)import pandas as pd#(lf)#(lf)banco = r""C:\Users\lucas\Documents\portfolio-dados\sql-olist\data\olist.db""#(lf)con = sqlite3.connect(banco)#(lf)#(lf)fato_vendas = pd.read_sql(""SELECT * FROM vw_fato_vendas"", con)#(lf)dim_produto = pd.read_sql(""SELECT * FROM vw_dim_produto"", con)#(lf)dim_cliente = pd.read_sql(""SELECT * FROM vw_dim_cliente"", con)#(lf)#(lf)fato_vendas[""data_compra""] = pd.to_datetime(fato_vendas[""data_compra""])#(lf)#(lf)con.close()"),
+				    dim_produto1 = Fonte{[Name="dim_produto"]}[Value],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(dim_produto1,{{"cod_produto", type text}, {"categoria", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+
